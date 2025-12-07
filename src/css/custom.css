@@ -1,30 +1,145 @@
 /**
- * Any CSS included here will be global. The classic template
- * bundles Infima by default. Infima is a CSS framework designed to
- * work well for content-centric websites.
+ * Waal.ai Custom Styles
+ * Brand colors and design system implementation
  */
 
-/* You can override the default Infima variables here. */
+/* System font stack for optimal performance */
 :root {
-  --ifm-color-primary: #2e8555;
-  --ifm-color-primary-dark: #29784c;
-  --ifm-color-primary-darker: #277148;
-  --ifm-color-primary-darkest: #205d3b;
-  --ifm-color-primary-light: #33925d;
-  --ifm-color-primary-lighter: #359962;
-  --ifm-color-primary-lightest: #3cad6e;
-  --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  --ifm-font-family-base: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 
+    Roboto, Oxygen, Ubuntu, Cantarell, 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
 }
 
-/* For readability concerns, you should choose a lighter palette in dark mode. */
+/* Waal.ai Brand Colors - Light Mode */
+:root {
+  /* Primary Navy Blue */
+  --ifm-color-primary: #002B5C;
+  --ifm-color-primary-dark: #001F42;
+  --ifm-color-primary-darker: #001a38;
+  --ifm-color-primary-darkest: #00152e;
+  --ifm-color-primary-light: #003770;
+  --ifm-color-primary-lighter: #003d7a;
+  --ifm-color-primary-lightest: #004d99;
+  
+  /* Accent Colors */
+  --waal-orange: #FF7F41;
+  --waal-gold: #FFC107;
+  --waal-light-bg: #E6EDF5;
+  --waal-green: #4CAF50;
+  
+  /* UI Enhancements */
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 43, 92, 0.1);
+  --ifm-navbar-background-color: #ffffff;
+  --ifm-navbar-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+  --ifm-footer-background-color: #002B5C;
+  --ifm-heading-color: #002B5C;
+  --ifm-link-color: #FF7F41;
+  --ifm-link-hover-color: #FFC107;
+}
+
+/* Waal.ai Brand Colors - Dark Mode */
 [data-theme='dark'] {
-  --ifm-color-primary: #25c2a0;
-  --ifm-color-primary-dark: #21af90;
-  --ifm-color-primary-darker: #1fa588;
-  --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #29d5b0;
-  --ifm-color-primary-lighter: #32d8b4;
-  --ifm-color-primary-lightest: #4fddbf;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+  --ifm-color-primary: #FF7F41;
+  --ifm-color-primary-dark: #ff6b28;
+  --ifm-color-primary-darker: #ff6018;
+  --ifm-color-primary-darkest: #f54500;
+  --ifm-color-primary-light: #ff935a;
+  --ifm-color-primary-lighter: #ff9e6a;
+  --ifm-color-primary-lightest: #ffb894;
+  
+  --docusaurus-highlighted-code-line-bg: rgba(255, 127, 65, 0.1);
+  --ifm-navbar-background-color: #001F42;
+  --ifm-footer-background-color: #001a38;
+  --ifm-background-color: #0a1929;
+  --ifm-background-surface-color: #001F42;
+  --ifm-heading-color: #ffffff;
+  --ifm-link-color: #FFC107;
+  --ifm-link-hover-color: #FF7F41;
+}
+
+/* Custom Button Styles */
+.navbar-try-button {
+  background-color: var(--waal-orange) !important;
+  color: white !important;
+  font-weight: 600 !important;
+  padding: 0.5rem 1.5rem !important;
+  border-radius: 0.75rem !important;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 4px 6px rgba(255, 127, 65, 0.25) !important;
+}
+
+.navbar-try-button:hover {
+  background-color: var(--waal-gold) !important;
+  box-shadow: 0 6px 12px rgba(255, 193, 7, 0.35) !important;
+  transform: translateY(-1px);
+}
+
+/* Hero Section Customization */
+.hero--primary {
+  background: linear-gradient(135deg, #002B5C 0%, #001F42 100%);
+  color: white;
+}
+
+.hero__title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: white;
+}
+
+.hero__subtitle {
+  font-size: 1.25rem;
+  color: var(--waal-light-bg);
+}
+
+/* Button Styling */
+.button--secondary {
+  background-color: var(--waal-orange);
+  border-color: var(--waal-orange);
+  color: white;
+  font-weight: 600;
+  border-radius: 0.75rem;
+  padding: 0.75rem 2rem;
+  transition: all 0.3s ease;
+}
+
+.button--secondary:hover {
+  background-color: var(--waal-gold);
+  border-color: var(--waal-gold);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(255, 193, 7, 0.35);
+}
+
+/* Card Styles */
+.card {
+  border-radius: 1rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* Sidebar Customization */
+.menu__link--active {
+  background-color: rgba(255, 127, 65, 0.1);
+  border-left: 3px solid var(--waal-orange);
+  font-weight: 600;
+}
+
+/* Code Blocks */
+.prism-code {
+  border-radius: 0.75rem;
+}
+
+/* Responsive Typography */
+@media (max-width: 768px) {
+  .hero__title {
+    font-size: 2rem;
+  }
+  
+  .hero__subtitle {
+    font-size: 1rem;
+  }
 }

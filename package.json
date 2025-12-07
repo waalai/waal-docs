@@ -1,6 +1,7 @@
 {
-  "name": "docusaurus",
-  "version": "0.0.0",
+  "name": "waal-docs",
+  "version": "1.0.0",
+  "description": "Waal.ai Documentation - HowTo guides and documentation for the AI-powered discovery platform",
   "private": true,
   "scripts": {
     "docusaurus": "docusaurus",
@@ -41,6 +42,5 @@
   },
   "engines": {
     "node": ">=20.0"
-  },
-  "description": "Docusaurus example project"
+  }
 }
