@@ -111,4 +111,4 @@ This documentation will help you:
 - Share or export results  
 - Manage privacy, data, and compliance  
 
-Start by exploring **Your Discovery Hub →**
+**Initiate your discovery workflow →**

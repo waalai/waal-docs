@@ -20,10 +20,10 @@ const config = {
   },
 
   // Set the production url of your site here
-  url: 'https://docs.waal.ai',
+  url: 'https://waalai.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/',
+  baseUrl: '/waal-docs/',
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
@@ -80,8 +80,8 @@ const config = {
             label: 'Documentation',
           },
           {
-            href: 'https://waal.ai',
-            label: 'Try Waal.ai',
+            href: 'https://app.waal.ai',
+            label: 'Start Your Discovery',
             position: 'right',
             className: 'navbar-try-button',
           },
@@ -89,34 +89,6 @@ const config = {
       },
       footer: {
         style: 'dark',
-        links: [
-          {
-            title: 'Product',
-            items: [
-              {
-                label: 'Waal.ai Platform',
-                href: 'https://waal.ai',
-              },
-              {
-                label: 'Documentation',
-                to: '/docs/intro',
-              },
-            ],
-          },
-          {
-            title: 'Company',
-            items: [
-              {
-                label: 'About',
-                href: 'https://waal.ai/about',
-              },
-              {
-                label: 'Contact',
-                href: 'https://waal.ai/contact',
-              },
-            ],
-          },
-        ],
         copyright: `Copyright © ${new Date().getFullYear()} Waal.ai. All rights reserved.`,
       },
       prism: {
