@@ -1,20 +1,12 @@
 ---
 id: discovery-hub
-title: Your Discovery Hub
-sidebar_position: 1
+title: Discovery Hub
 ---
 
-# Your Discovery Hub  
+# Discovery Hub  
 A single place to design, run, and track every discovery workflow you create.
 
-<div className="video-container">
-  <iframe 
-    src="https://www.loom.com/embed/PLACEHOLDER" 
-    frameBorder="0" 
-    allowFullScreen 
-    style={{width: '100%', height: '400px'}}
-  />
-</div>
+> 📹 **Video walkthrough coming soon**
 
 ---
 

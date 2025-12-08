@@ -1,20 +1,12 @@
 ---
-id: interview-insights
-title: Interview Insights
-sidebar_position: 3
+id: insights-from-interview
+title: Insights from the Interview (SIID Powered - Smart Waal)
 ---
 
-# Interview Insights  
+# Insights from the Interview (SIID Powered - Smart Waal)  
 AI-generated insights from your participant responses — powered by Waal's SIID multi-agent reasoning pipeline.
 
-<div className="video-container">
-  <iframe 
-    src="https://www.loom.com/embed/PLACEHOLDER" 
-    frameBorder="0"
-    allowFullScreen
-    style={{width: '100%', height: '400px'}}
-  />
-</div>
+> 📹 **Video walkthrough coming soon**
 
 ---
 

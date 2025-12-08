@@ -1,10 +1,9 @@
 ---
-id: interview-process
-title: How Waal Interviews Work
-sidebar_position: 8
+id: discovery-interviews
+title: Discovery Interviews (AI-Powered)
 ---
 
-# 🎙️ How Waal Interviews Work  
+# 🎙️ Discovery Interviews (AI-Powered)  
 A Waal interview is designed to be **flexible, transparent, and participant-centred**, giving people full control over how and when they respond.  
 We call this **Participant Agency** — the belief that participants should guide the interview, not the other way around.
 

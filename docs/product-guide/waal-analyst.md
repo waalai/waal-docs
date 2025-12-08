@@ -1,20 +1,12 @@
 ---
-id: waal-analyst
-title: Waal Analyst
-sidebar_position: 4
+id: detail-analysis
+title: Detail Analysis (SIID Powered - Waal Analyst)
 ---
 
-# Waal Analyst  
+# Detail Analysis (SIID Powered - Waal Analyst)  
 Your AI data analyst for deeper, tailored analysis on top of your discovery insights.
 
-<div className="video-container">
-  <iframe 
-    src="https://www.loom.com/embed/PLACEHOLDER"
-    frameBorder="0"
-    allowFullScreen
-    style={{width: '100%', height: '400px'}}
-  />
-</div>
+> 📹 **Video walkthrough coming soon**
 
 ---
 

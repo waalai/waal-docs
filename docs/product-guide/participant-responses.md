@@ -1,20 +1,12 @@
 ---
-id: participant-responses
-title: Participant Responses
-sidebar_position: 5
+id: discovery-interview-transcripts
+title: Discovery Interview Transcripts
 ---
 
-# Participant Responses  
+# Discovery Interview Transcripts  
 Track individual interviews, response quality, and transcript access for each participant.
 
-<div className="video-container">
-  <iframe 
-    src="https://www.loom.com/embed/PLACEHOLDER"
-    frameBorder="0"
-    allowFullScreen
-    style={{width: '100%', height: '400px'}}
-  />
-</div>
+> 📹 **Video walkthrough coming soon**
 
 ---
 

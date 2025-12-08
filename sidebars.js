@@ -3,34 +3,47 @@
 /**
  * Waal.ai Documentation Sidebar
  * 
- * This defines the structure of your documentation.
- * Add your HowTo guides and documentation pages here.
+ * Professional structure matching major SaaS platforms
  * 
  * @type {import('@docusaurus/plugin-content-docs').SidebarsConfig}
  */
 const sidebars = {
   tutorialSidebar: [
     'intro',
-    'discovery-hub',
-    'create-discovery-workflow',
-    'interview-insights',
-    'waal-analyst',
-    'participant-responses',
-    'share-and-export',
-    'data-collection-privacy',
-    'interview-process',
-    // Add your documentation structure here
-    // Example:
-    // {
-    //   type: 'category',
-    //   label: 'Getting Started',
-    //   items: ['getting-started/overview', 'getting-started/quick-start'],
-    // },
-    // {
-    //   type: 'category',
-    //   label: 'HowTo Guides',
-    //   items: ['howto/create-test', 'howto/analyze-results'],
-    // },
+    {
+      type: 'category',
+      label: 'Product Guide',
+      collapsed: false,
+      items: [
+        'product-guide/discovery-workflow',
+        'product-guide/discovery-hub',
+        'product-guide/discovery-interviews',
+        'product-guide/discovery-interview-transcripts',
+        'product-guide/insights-from-interview',
+        'product-guide/detail-analysis',
+        'product-guide/share-insights',
+        'product-guide/export-workspace',
+      ],
+    },
+    {
+      type: 'category',
+      label: 'Reference',
+      collapsed: true,
+      items: [
+        'reference/glossary',
+        'reference/faq',
+        'reference/data-collection-privacy',
+      ],
+    },
+    {
+      type: 'category',
+      label: 'Support',
+      collapsed: true,
+      items: [
+        'support/troubleshooting',
+        'support/contact-support',
+      ],
+    },
   ],
 };
 

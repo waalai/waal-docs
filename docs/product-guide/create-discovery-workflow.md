@@ -1,20 +1,12 @@
 ---
-id: create-discovery-workflow
-title: Create a Discovery Workflow
-sidebar_position: 2
+id: discovery-workflow
+title: Discovery Workflow
 ---
 
-# Create a Discovery Workflow  
+# Discovery Workflow  
 Turn your learning goal into a structured, AI-generated discovery rubric in minutes.
 
-<div className="video-container">
-  <iframe 
-    src="https://www.loom.com/embed/PLACEHOLDER" 
-    frameBorder="0" 
-    allowFullScreen 
-    style={{width: '100%', height: '400px'}}
-  />
-</div>
+> 📹 **Video walkthrough coming soon**
 
 ---
 

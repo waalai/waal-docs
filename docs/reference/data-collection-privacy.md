@@ -1,7 +1,6 @@
 ---
 id: data-collection-privacy
 title: Data Collection & Privacy
-sidebar_position: 7
 ---
 
 # 🔐 Data Collection & Privacy  
